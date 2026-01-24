@@ -2,7 +2,7 @@ import os
 import sqlite3
 import pandas as pd
 
-db_path = "view_data/pebble_documents.sqlite"
+db_path = "epa_pebble_crawl.sqlite"
 
 print("CWD:", os.getcwd())
 print("DB exists:", os.path.exists(db_path))
@@ -20,4 +20,4 @@ con.close()
 
 print("df.shape:", df.shape)
 print(df.columns.tolist())
-print(df.head(1).to_string(index=False))
+print(df.head(3).to_string(index=False))
